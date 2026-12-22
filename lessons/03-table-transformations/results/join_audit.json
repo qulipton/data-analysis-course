@@ -1,0 +1,15 @@
+{
+  "left_input": "decisions.csv",
+  "left_rows": 6830,
+  "right_input": "partial_lookup (учебная копия lookup без первой строки)",
+  "right_rows": 469,
+  "left_join_rows": 6830,
+  "inner_join_rows": 6805,
+  "unmatched_left_rows": 25,
+  "expected_relation": "many_to_one",
+  "right_key": [
+    "lei",
+    "activity_year"
+  ],
+  "coverage": "учебная неполная доставка справочника; исходный organizations.csv не изменялся"
+}
